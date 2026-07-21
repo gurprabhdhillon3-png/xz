@@ -1,0 +1,43 @@
+#------------------------------------
+# My weather Report
+# File:my-weather-reporter.py
+#-----------------------------------
+
+
+# Part 1 - User Input
+city=input("Enter your city name:")
+temp=float(input("Enter today's temperature in C:"))
+
+
+# Part 2 - if STATEMENT
+if temp>35:
+    print("Warning: It is very hot today!")
+
+
+# PART 3 - if-else
+if temp>25:
+    print("Great day to go outdide!")
+else:
+    print("Grab a jacket before you go out!")
+
+
+# PART 4 - if-elif-else
+if temp>35:
+    print("Weather: Scorching Hot")
+elif temp>25:
+    print("Weather: Warm and sunny")
+elif temp>15:
+    print("Weather: Cool and breezy")
+else:
+    print("Weather: Cold - stay warm!")
+
+
+# PART 5 - datetime MODULE
+import datetime
+import calendar
+
+now=datetime.datetime.now()
+print("City:",city)
+print("Time now:",now)
+
+print(calendar.calendar(now.year))
